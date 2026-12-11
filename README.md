@@ -4,6 +4,14 @@
 Estudante de Ciência da Computação na UNIFACS (Salvador), com foco em Cloud e desenvolvimento de sistemas.
 Busco estágio em desenvolvimento de software, e meu objetivo é trabalhar como Cloud Engineer. Gosto de criar projetos do zero e de Linux.
 
+## O que já pratiquei
+- **Vibe coding:** desenvolvo com IA (Claude). No TeamTalk deixei as regras para pessoas e IAs no [AGENTS.md](https://github.com/Os-Baianos/project-teamtalk/blob/main/AGENTS.md), e o CodeSentry também foi feito assim.
+- **Supabase:** Auth, RLS, Realtime e Storage no TeamTalk.
+- **Vercel:** site em produção com deploy automático ([project-teamtalk.vercel.app](https://project-teamtalk.vercel.app)).
+- **Documentação de software:** requisitos funcionais e não funcionais, casos de uso e diagramas UML, na pasta [docs](https://github.com/Os-Baianos/project-teamtalk/tree/main/docs) do TeamTalk.
+- **CI/CD com GitHub Actions:** deploy na Vercel no TeamTalk e geração dos binários a cada release no CodeSentry.
+- **GitHub Projects:** quadro Kanban, issues, uma branch por issue e PRs ligados às issues no TeamTalk.
+
 ## Tecnologias e Ferramentas
 **Linguagens e frameworks**
 
@@ -20,8 +28,6 @@ Chat corporativo para celular, feito em equipe como avaliação da UNIFACS.
 - **O que faz:** login, caixa de entrada, mensagens em tempo real, envio de PDF e painel de administração.
 - **Tecnologias:** Next.js · TypeScript · Supabase (Auth, RLS, Realtime, Storage) · Vercel · GitHub Actions
 - **Minha parte:** infraestrutura (Supabase, Vercel e pipeline de deploy) e boa parte do app.
-- **Documentação:** [requisitos funcionais e não funcionais, casos de uso e diagramas UML](https://github.com/Os-Baianos/project-teamtalk/tree/main/docs).
-- **Organização:** quadro Kanban no GitHub Projects, uma branch por issue e PRs ligados às issues. As regras para pessoas e IAs estão no [AGENTS.md](https://github.com/Os-Baianos/project-teamtalk/blob/main/AGENTS.md).
 - **Escopo:** projeto em equipe
 
 ### [CodeSentry](https://github.com/Acebmoon/codesentry)
