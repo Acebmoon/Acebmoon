@@ -36,6 +36,13 @@ Detector de vulnerabilidades e segredos em código-fonte.
 
 - **Tecnologias:** Python · cibersegurança · análise de código · GitHub Actions
 
+### Caelestia
+Launcher de jogos para PC com interface de console e um app Android para jogar os jogos do PC no celular.
+
+- **O que faz:** o launcher organiza os jogos e funciona com controle; o Caelestia Stream transmite o jogo do PC para o celular pela rede local ou por VPN (Tailscale), com controle virtual editável e suporte a giroscópio.
+- **Tecnologias:** Godot (launcher) · Kotlin e Jetpack Compose (app Android) · Tailscale
+- **Escopo:** projeto pessoal
+
 ## Experiência
 - **Monitor de AWS (UNIFACS):** aulas semanais sobre EC2, Linux e servidores.
 
