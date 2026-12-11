@@ -36,7 +36,7 @@ Detector de vulnerabilidades e segredos em código-fonte.
 
 - **Tecnologias:** Python · cibersegurança · análise de código · GitHub Actions
 
-### Caelestia
+### [Caelestia](https://github.com/Acebmoon/caelestia-link)
 Launcher de jogos para PC com interface de console e um app Android para jogar os jogos do PC no celular.
 
 - **O que faz:** o launcher organiza os jogos e funciona com controle; o Caelestia Stream transmite o jogo do PC para o celular pela rede local ou por VPN (Tailscale), com controle virtual editável e suporte a giroscópio.
