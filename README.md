@@ -5,12 +5,14 @@ Estudante de Ciência da Computação na UNIFACS (Salvador), com foco em Cloud e
 Busco estágio em desenvolvimento de software, e meu objetivo é trabalhar como Cloud Engineer. Gosto de criar projetos do zero e de Linux.
 
 ## O que já pratiquei
-- **Vibe coding:** desenvolvo com IA (Claude). No TeamTalk deixei as regras para pessoas e IAs no [AGENTS.md](https://github.com/Os-Baianos/project-teamtalk/blob/main/AGENTS.md), e o CodeSentry também foi feito assim.
-- **Supabase:** Auth, RLS, Realtime e Storage no TeamTalk.
-- **Vercel:** site em produção com deploy automático ([project-teamtalk.vercel.app](https://project-teamtalk.vercel.app)).
-- **Documentação de software:** requisitos funcionais e não funcionais, casos de uso e diagramas UML, na pasta [docs](https://github.com/Os-Baianos/project-teamtalk/tree/main/docs) do TeamTalk.
-- **CI/CD com GitHub Actions:** deploy na Vercel no TeamTalk e geração dos binários a cada release no CodeSentry.
-- **GitHub Projects:** quadro Kanban, issues, uma branch por issue e PRs ligados às issues no TeamTalk.
+| Área | O que fiz | Onde ver |
+|---|---|---|
+| Vibe coding | Desenvolvo com IA (Claude); no TeamTalk deixei as regras para pessoas e IAs em um arquivo, e o CodeSentry também foi feito assim | [AGENTS.md](https://github.com/Os-Baianos/project-teamtalk/blob/main/AGENTS.md), [CodeSentry](https://github.com/Acebmoon/codesentry) |
+| Supabase | Auth, RLS, Realtime e Storage privado em um chat corporativo | [TeamTalk](https://github.com/Os-Baianos/project-teamtalk) |
+| Vercel | Site em produção com deploy automático a partir da `main` | [project-teamtalk.vercel.app](https://project-teamtalk.vercel.app) |
+| CI/CD com GitHub Actions | Deploy na Vercel e verificação do design system no TeamTalk; binários gerados a cada release no CodeSentry | [workflows](https://github.com/Os-Baianos/project-teamtalk/tree/main/.github/workflows) |
+| Documentação de software | Requisitos funcionais e não funcionais, regras de negócio, casos de uso, modelo de dados e diagramas UML (caso de uso, estados, atividades, classes, componentes, implantação) | [docs](https://github.com/Os-Baianos/project-teamtalk/tree/main/docs) |
+| GitHub Projects | Quadro Kanban da equipe, uma branch por issue e PRs ligados às issues | [issues do TeamTalk](https://github.com/Os-Baianos/project-teamtalk/issues) |
 
 ## Tecnologias e Ferramentas
 **Linguagens e frameworks**
