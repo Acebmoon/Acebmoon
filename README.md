@@ -7,10 +7,10 @@ Busco estágio em desenvolvimento de software, e meu objetivo é trabalhar como 
 ## O que já pratiquei
 | Área | O que fiz | Onde ver |
 |---|---|---|
-| Vibe coding | Desenvolvo com IA (Claude) no dia a dia; o CodeSentry foi feito assim, e o TeamTalk tem um arquivo com regras para pessoas e IAs trabalharem no mesmo repositório | [AGENTS.md](https://github.com/Os-Baianos/project-teamtalk/blob/main/AGENTS.md), [CodeSentry](https://github.com/Acebmoon/codesentry) |
+| Vibe coding | Desenvolvo com IA (Claude) no dia a dia; o CodeSentry foi feito assim, e no TeamTalk criei o arquivo com as regras para pessoas e IAs trabalharem no mesmo repositório | [AGENTS.md](https://github.com/Os-Baianos/project-teamtalk/blob/main/AGENTS.md), [CodeSentry](https://github.com/Acebmoon/codesentry) |
 | Supabase | Criei e configurei o projeto do TeamTalk e usei Auth, Realtime e Storage no front-end do app | [TeamTalk](https://github.com/Os-Baianos/project-teamtalk) |
 | Vercel | Site em produção com deploy automático a partir da `main` | [project-teamtalk.vercel.app](https://project-teamtalk.vercel.app) |
-| CI/CD com GitHub Actions | Pipeline de deploy na Vercel no TeamTalk; no CodeSentry, os binários são gerados a cada release | [workflows](https://github.com/Os-Baianos/project-teamtalk/tree/main/.github/workflows), [CodeSentry](https://github.com/Acebmoon/codesentry/releases) |
+| CI/CD com GitHub Actions | Criei o pipeline de deploy na Vercel do TeamTalk; no CodeSentry, os binários são gerados a cada release | [workflows](https://github.com/Os-Baianos/project-teamtalk/tree/main/.github/workflows), [CodeSentry](https://github.com/Acebmoon/codesentry/releases) |
 | GitHub Projects | Quadro Kanban da equipe; trabalho por issue, com uma branch e um PR por tarefa | [PRs do TeamTalk](https://github.com/Os-Baianos/project-teamtalk/pulls?q=is%3Apr+author%3AAcebmoon) |
 
 ## Tecnologias e Ferramentas
