@@ -7,12 +7,11 @@ Busco estágio em desenvolvimento de software, e meu objetivo é trabalhar como 
 ## O que já pratiquei
 | Área | O que fiz | Onde ver |
 |---|---|---|
-| Vibe coding | Desenvolvo com IA (Claude); no TeamTalk deixei as regras para pessoas e IAs em um arquivo, e o CodeSentry também foi feito assim | [AGENTS.md](https://github.com/Os-Baianos/project-teamtalk/blob/main/AGENTS.md), [CodeSentry](https://github.com/Acebmoon/codesentry) |
-| Supabase | Auth, RLS, Realtime e Storage privado em um chat corporativo | [TeamTalk](https://github.com/Os-Baianos/project-teamtalk) |
+| Vibe coding | Desenvolvo com IA (Claude) no dia a dia; o CodeSentry foi feito assim, e o TeamTalk tem um arquivo com regras para pessoas e IAs trabalharem no mesmo repositório | [AGENTS.md](https://github.com/Os-Baianos/project-teamtalk/blob/main/AGENTS.md), [CodeSentry](https://github.com/Acebmoon/codesentry) |
+| Supabase | Criei e configurei o projeto do TeamTalk e usei Auth, Realtime e Storage no front-end do app | [TeamTalk](https://github.com/Os-Baianos/project-teamtalk) |
 | Vercel | Site em produção com deploy automático a partir da `main` | [project-teamtalk.vercel.app](https://project-teamtalk.vercel.app) |
-| CI/CD com GitHub Actions | Deploy na Vercel e verificação do design system no TeamTalk; binários gerados a cada release no CodeSentry | [workflows](https://github.com/Os-Baianos/project-teamtalk/tree/main/.github/workflows) |
-| Documentação de software | Requisitos funcionais e não funcionais, regras de negócio, casos de uso, modelo de dados e diagramas UML (caso de uso, estados, atividades, classes, componentes, implantação) | [docs](https://github.com/Os-Baianos/project-teamtalk/tree/main/docs) |
-| GitHub Projects | Quadro Kanban da equipe, uma branch por issue e PRs ligados às issues | [issues do TeamTalk](https://github.com/Os-Baianos/project-teamtalk/issues) |
+| CI/CD com GitHub Actions | Pipeline de deploy na Vercel no TeamTalk; no CodeSentry, os binários são gerados a cada release | [workflows](https://github.com/Os-Baianos/project-teamtalk/tree/main/.github/workflows), [CodeSentry](https://github.com/Acebmoon/codesentry/releases) |
+| GitHub Projects | Quadro Kanban da equipe; trabalho por issue, com uma branch e um PR por tarefa | [PRs do TeamTalk](https://github.com/Os-Baianos/project-teamtalk/pulls?q=is%3Apr+author%3AAcebmoon) |
 
 ## Tecnologias e Ferramentas
 **Linguagens e frameworks**
@@ -29,7 +28,7 @@ Chat corporativo para celular, feito em equipe como avaliação da UNIFACS.
 
 - **O que faz:** login, caixa de entrada, mensagens em tempo real, envio de PDF e painel de administração.
 - **Tecnologias:** Next.js · TypeScript · Supabase (Auth, RLS, Realtime, Storage) · Vercel · GitHub Actions
-- **Minha parte:** infraestrutura (Supabase, Vercel e pipeline de deploy) e boa parte do app.
+- **Minha parte:** infraestrutura (projeto no Supabase, Vercel e pipeline de deploy) e as telas do front-end.
 - **Escopo:** projeto em equipe
 
 ### [CodeSentry](https://github.com/Acebmoon/codesentry)
